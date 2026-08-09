@@ -124,11 +124,21 @@ something failed was most of the actual engineering work.
 
 ## Screenshots
 
-| | |
-|---|---|
-| ![Pods](docs/screenshots/pods.png) | ![Grafana](docs/screenshots/grafana.png) |
-| ![ArgoCD](docs/screenshots/argocd.png) | ![Ping test](docs/screenshots/ping.png) |
+### Kubernetes Pods
 
+![Kubernetes Pods](docs/screenshots/pods.png)
+
+### Grafana Monitoring
+
+![Grafana Dashboard](docs/screenshots/grafana.png)
+
+### ArgoCD
+
+![ArgoCD](docs/screenshots/argocd.png)
+
+### Ping Test
+
+![Ping Test](docs/screenshots/ping-test.png)
 ## License
 
 MIT
