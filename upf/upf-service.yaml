@@ -3,6 +3,8 @@ kind: Service
 metadata:
   name: open5gs-upf
   namespace: open5gs
+  labels:
+    app: open5gs-upf
 spec:
   clusterIP: None
   selector:
@@ -16,3 +18,7 @@ spec:
       port: 2152
       targetPort: 2152
       protocol: UDP
+    - name: metrics
+      port: 9090
+      targetPort: 9090
+      protocol: TCP
